@@ -1323,3 +1323,40 @@ img {
 }
 
 
+
+
+
+
+/* Navigation Menu Fix */
+
+header .main-menu .container {
+    display: grid;
+    grid-template-columns: 250px minmax(0, 1fr);
+    align-items: center;
+    gap: 20px;
+}
+
+header .main-menu .container .right-side {
+    text-align: right;
+}
+
+header .main-menu .container ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+}
+
+header .main-menu .container ul li {
+    display: block;
+}
+
+header .main-menu .container ul li a {
+    padding: 0 8px;
+    white-space: nowrap;
+}
+
+header .main-menu .container ul li:last-child a {
+    padding-right: 8px;
+}
+
